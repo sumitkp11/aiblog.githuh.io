@@ -5,7 +5,7 @@
   <subtitle>This is a longer description about your blog.</subtitle>
   <link href="https://example.com/feed/feed.xml" rel="self" />
   <link href="https://example.com/" />
-  <updated>2026-12-16T17:07:36Z</updated>
+  <updated>2026-12-16T18:31:37Z</updated>
   <id>https://example.com/</id>
   <author>
     <name>Your Name</name>
@@ -13,7 +13,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/ms-learnings/part-1/" />
-    <updated>2026-12-16T17:07:36Z</updated>
+    <updated>2026-12-16T18:31:37Z</updated>
     <id>https://example.com/blog/ms-learnings/part-1/</id>
     <content type="html">&lt;h1 id=&quot;explore-microsoft-copilot-studio-and-agent-harnesses&quot;&gt;Explore Microsoft Copilot Studio and agent harnesses&lt;/h1&gt;
 &lt;h2 id=&quot;learning-path-1-get-started-with-ai-first-solutions&quot;&gt;Learning Path-1: Get started with Ai-first solutions&lt;/h2&gt;
@@ -66,7 +66,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/foundry-basics/" />
-    <updated>2026-12-16T17:07:36Z</updated>
+    <updated>2026-12-16T18:31:37Z</updated>
     <id>https://example.com/blog/microsoft-foundry/foundry-basics/</id>
     <content type="html">&lt;h1 id=&quot;microsoft-foundry-basics&quot;&gt;Microsoft Foundry Basics:&lt;/h1&gt;
 &lt;h2 id=&quot;foundry-rbac-roles&quot;&gt;Foundry RBAC roles:&lt;/h2&gt;
@@ -94,7 +94,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/azure-foundry-basics/" />
-    <updated>2026-12-16T17:07:36Z</updated>
+    <updated>2026-12-16T18:31:37Z</updated>
     <id>https://example.com/blog/microsoft-foundry/azure-foundry-basics/</id>
     <content type="html">&lt;h2 id=&quot;foundry-tools&quot;&gt;Foundry Tools&lt;/h2&gt;
 &lt;ol&gt;
@@ -117,7 +117,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/new-copilot-studio/" />
-    <updated>2026-12-16T17:07:36Z</updated>
+    <updated>2026-12-16T18:31:37Z</updated>
     <id>https://example.com/blog/copilot-studio/new-copilot-studio/</id>
     <content type="html">&lt;h1 id=&quot;the-new-copilot-studio-experience&quot;&gt;The New Copilot Studio Experience&lt;/h1&gt;
 &lt;hr&gt;
@@ -165,7 +165,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/everything/" />
-    <updated>2026-12-16T17:07:36Z</updated>
+    <updated>2026-12-16T18:31:37Z</updated>
     <id>https://example.com/blog/copilot-studio/everything/</id>
     <content type="html">&lt;h3 id=&quot;everything-start-to-finish&quot;&gt;Everything Start to Finish&lt;/h3&gt;
 &lt;h2 id=&quot;create-an-agent&quot;&gt;Create an agent&lt;/h2&gt;
@@ -246,7 +246,7 @@ g.&lt;/li&gt;
   <entry>
     <title></title>
     <link href="https://example.com/blog/ai-fundamentals/" />
-    <updated>2026-12-16T17:07:36Z</updated>
+    <updated>2026-12-16T18:31:37Z</updated>
     <id>https://example.com/blog/ai-fundamentals/</id>
     <content type="html">&lt;h1 id=&quot;ai-fundamentals&quot;&gt;AI Fundamentals&lt;/h1&gt;
 &lt;ul&gt;
@@ -335,6 +335,23 @@ Agents | Evaluations | Files and datasets | Vector indexes | Flows | Connections
 &lt;/li&gt;
 &lt;li&gt;&lt;/li&gt;
 &lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Microsoft AI Certification 2027 Targets</title>
+    <link href="https://example.com/blog/ai-certification/" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <id>https://example.com/blog/ai-certification/</id>
+    <content type="html">&lt;h2 id=&quot;microsoft-certification&quot;&gt;Microsoft Certification&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals&quot;&gt;AI-901: Azure AI Fundamentals&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/credentials/certifications/copilot-and-agent-administration-fundamentals/&quot;&gt;AB-900: Copilot and Agent Administration Fundamentals&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/?&quot;&gt;AI-103: Azure AI Apps and Agents Developer Associate&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/credentials/certifications/multi-agent-ai-solutions-expert/&quot;&gt;AI-500: Multi-Agent AI Solutions Expert&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/credentials/certifications/intelligent-applications-builder-associate/&quot;&gt;AB-410: Intelligent Applications Builder Associate&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/credentials/certifications/ai-agent-builder-associate/&quot;&gt;AB-620: AI Agent Builder Associate&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/&quot;&gt;GH-600: GitHub Agentic AI Developer&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
 </content>
   </entry>
   <entry>
@@ -531,30 +548,6 @@ Agents | Evaluations | Files and datasets | Vector indexes | Flows | Connections
 &lt;ul&gt;
 &lt;li&gt;Trigger phrases indicate to the agent what typical user utterances should trigger a specific topic.&lt;/li&gt;
 &lt;li&gt;&lt;/li&gt;
-&lt;/ul&gt;
-</content>
-  </entry>
-  <entry>
-    <title>Admin Cost Governance</title>
-    <link href="https://example.com/blog/copilot-studio/cost-governance/" />
-    <updated>2026-10-19T00:00:00Z</updated>
-    <id>https://example.com/blog/copilot-studio/cost-governance/</id>
-    <content type="html">&lt;h2 id=&quot;role-of-admins&quot;&gt;Role of Admins&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Admins watch the same Copilot Credit consumption.&lt;/li&gt;
-&lt;li&gt;They fund the capacity&lt;/li&gt;
-&lt;li&gt;Govern how the capacity is shared and used.&lt;/li&gt;
-&lt;li&gt;Copilot Credits are pooled at tenant level.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;funding-models&quot;&gt;Funding models&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Pay-as-you-go: Usage is billed to an Azure subscription after the billing month. There is no upfront commitment.&lt;/li&gt;
-&lt;li&gt;Prepaid capacity: Organization purchase Copilot Credit packs in advance. There is an upfront commitment. Credits are bought before consumed.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;admins-that-govern&quot;&gt;Admins that govern&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Microsoft 365 admin center&lt;/li&gt;
-&lt;li&gt;Power Platform admin center&lt;/li&gt;
 &lt;/ul&gt;
 </content>
   </entry>
