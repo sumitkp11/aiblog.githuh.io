@@ -5,15 +5,61 @@
   <subtitle>This is a longer description about your blog.</subtitle>
   <link href="https://example.com/feed/feed.xml" rel="self" />
   <link href="https://example.com/" />
-  <updated>2026-12-16T18:31:37Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <id>https://example.com/</id>
   <author>
     <name>Your Name</name>
   </author>
   <entry>
+    <title>Microsoft Dataverse Foundation</title>
+    <link href="https://example.com/blog/microsoft-dataverse/dataverse-basics/" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <id>https://example.com/blog/microsoft-dataverse/dataverse-basics/</id>
+    <content type="html">&lt;h2 id=&quot;microsoft-dataverse&quot;&gt;Microsoft Dataverse&lt;/h2&gt;
+&lt;h2 id=&quot;create-tables-using-copilot&quot;&gt;Create tables using Copilot&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Use &lt;code&gt;Start with Copilot&lt;/code&gt; and describe the table to be created.&lt;/li&gt;
+&lt;li&gt;Copilot interprets description and generates a draft table with suggested column names, data types and sample data to validate the structure.&lt;/li&gt;
+&lt;li&gt;Continue the conversation with Copilot to refine the table.&lt;/li&gt;
+&lt;li&gt;Each prompt will refine the table structure.&lt;/li&gt;
+&lt;li&gt;Copilot can also help define relationship between tables.&lt;/li&gt;
+&lt;li&gt;Copilot can help with integrating external data into existing tables by importing spreadsheet or connecting to external data sources.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;powerfx&quot;&gt;PowerFx&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;PowerFx is general-purpose, strongly-typed, declarative and functional programming language for low-code scenarios.
+a. General-purpose: Not limited to one narrow task. Used for wide range of app logic.
+b. Strongly-typed: Every value has a strict data type and PowerFx catches mismatched typed immediately.
+c. Declarative: Define what the result should be and PowerFx automatically recalculates and updates the app whenever the underlying data changes.
+d. Functional: Passing data into functions to get new results.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;It is similar to Microsoft Excel formulas.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In Dataverse, PowerFx is used in:
+a. Formula columns
+b. Rollup columns: The data are recalculated on a scheduled basis and are useful for generating summary metrics without custom reports or queries.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;formula-columns&quot;&gt;Formula Columns&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;They automatically compute their value based on a PowerFx formula that references other columns in the same row or in related rows.&lt;/li&gt;
+&lt;li&gt;The values are computed on the server when the record is read.&lt;/li&gt;
+&lt;li&gt;They always reflect the current state of the underlying data.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;dataverse-functions&quot;&gt;Dataverse Functions&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;It allows to define named reusable functions in PowerFx logic that execute on the server.&lt;/li&gt;
+&lt;li&gt;Dataverse Function accept input parameters and can be called from apps and flows; calculated columns compute a single value when a record is read.&lt;/li&gt;
+&lt;/ol&gt;
+</content>
+  </entry>
+  <entry>
     <title></title>
     <link href="https://example.com/blog/ms-learnings/part-1/" />
-    <updated>2026-12-16T18:31:37Z</updated>
+    <updated>2026-12-16T20:16:30Z</updated>
     <id>https://example.com/blog/ms-learnings/part-1/</id>
     <content type="html">&lt;h1 id=&quot;explore-microsoft-copilot-studio-and-agent-harnesses&quot;&gt;Explore Microsoft Copilot Studio and agent harnesses&lt;/h1&gt;
 &lt;h2 id=&quot;learning-path-1-get-started-with-ai-first-solutions&quot;&gt;Learning Path-1: Get started with Ai-first solutions&lt;/h2&gt;
@@ -66,7 +112,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/foundry-basics/" />
-    <updated>2026-12-16T18:31:37Z</updated>
+    <updated>2026-12-16T20:16:30Z</updated>
     <id>https://example.com/blog/microsoft-foundry/foundry-basics/</id>
     <content type="html">&lt;h1 id=&quot;microsoft-foundry-basics&quot;&gt;Microsoft Foundry Basics:&lt;/h1&gt;
 &lt;h2 id=&quot;foundry-rbac-roles&quot;&gt;Foundry RBAC roles:&lt;/h2&gt;
@@ -94,7 +140,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/azure-foundry-basics/" />
-    <updated>2026-12-16T18:31:37Z</updated>
+    <updated>2026-12-16T20:16:30Z</updated>
     <id>https://example.com/blog/microsoft-foundry/azure-foundry-basics/</id>
     <content type="html">&lt;h2 id=&quot;foundry-tools&quot;&gt;Foundry Tools&lt;/h2&gt;
 &lt;ol&gt;
@@ -117,7 +163,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/new-copilot-studio/" />
-    <updated>2026-12-16T18:31:37Z</updated>
+    <updated>2026-12-16T20:16:30Z</updated>
     <id>https://example.com/blog/copilot-studio/new-copilot-studio/</id>
     <content type="html">&lt;h1 id=&quot;the-new-copilot-studio-experience&quot;&gt;The New Copilot Studio Experience&lt;/h1&gt;
 &lt;hr&gt;
@@ -165,7 +211,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/everything/" />
-    <updated>2026-12-16T18:31:37Z</updated>
+    <updated>2026-12-16T20:16:30Z</updated>
     <id>https://example.com/blog/copilot-studio/everything/</id>
     <content type="html">&lt;h3 id=&quot;everything-start-to-finish&quot;&gt;Everything Start to Finish&lt;/h3&gt;
 &lt;h2 id=&quot;create-an-agent&quot;&gt;Create an agent&lt;/h2&gt;
@@ -246,7 +292,7 @@ g.&lt;/li&gt;
   <entry>
     <title></title>
     <link href="https://example.com/blog/ai-fundamentals/" />
-    <updated>2026-12-16T18:31:37Z</updated>
+    <updated>2026-12-16T20:16:30Z</updated>
     <id>https://example.com/blog/ai-fundamentals/</id>
     <content type="html">&lt;h1 id=&quot;ai-fundamentals&quot;&gt;AI Fundamentals&lt;/h1&gt;
 &lt;ul&gt;
@@ -500,55 +546,6 @@ Agents | Evaluations | Files and datasets | Vector indexes | Flows | Connections
 &lt;li&gt;Activity Maps&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id=&quot;analytics&quot;&gt;Analytics&lt;/h2&gt;
-</content>
-  </entry>
-  <entry>
-    <title>Interview Topics in Detail</title>
-    <link href="https://example.com/blog/copilot-studio/interview-topics-detailed/" />
-    <updated>2026-10-26T00:00:00Z</updated>
-    <id>https://example.com/blog/copilot-studio/interview-topics-detailed/</id>
-    <content type="html">&lt;h2 id=&quot;autonomous-agent&quot;&gt;Autonomous Agent&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Autonomous agents in Copilot Studio extend the value of generative orchestration by enabling AI to take action without waiting for a user prompt.&lt;/li&gt;
-&lt;li&gt;These agents perceive events, make decisions, and execute tasks independently by using triggers, instructions, and guardrails you define.&lt;/li&gt;
-&lt;li&gt;Instead of responding only in conversations, they operate continuously in the background—monitoring data, reacting to conditions, and running workflows at scale.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;semi-autonomous-agent&quot;&gt;Semi-autonomous Agent&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;A semi-autonomous agent works similarly, but it pauses to check in with a human for approval before taking any important action.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;generative-orchestration&quot;&gt;Generative Orchestration&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Generative orchestration lets your custom agent answer user queries with relevant topics, tools, other agents, and knowledge sources, and respond to event triggers.&lt;/li&gt;
-&lt;li&gt;Generative orchestration builds a plan to address a user query or event trigger using the name, description, inputs, and outputs of available topics, tools, agents, and knowledge.&lt;/li&gt;
-&lt;li&gt;For conversations, the system references the last 10 turns of conversation history to fill in inputs.&lt;/li&gt;
-&lt;li&gt;Link (https://learn.microsoft.com/en-us/microsoft-copilot-studio/faqs-generative-orchestration)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;copilot-foundational-elements&quot;&gt;Copilot Foundational Elements&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Knowledge: Allows the agent to use predefined documents, FAQs, or external data sources to provide instructions for the agent to respond.&lt;/li&gt;
-&lt;li&gt;Topics: Manages the conversation flows by defining intents, triggers, and responses for user queries.&lt;/li&gt;
-&lt;li&gt;Actions: Defines what the agent can do, such as triggering an action or workflow, calling an API, sending an email, or integrating with external systems to trigger an external workflow.&lt;/li&gt;
-&lt;li&gt;Triggers: Event-based starting points that initiate an automated flow, which help define specific conditions that activate specific actions.&lt;/li&gt;
-&lt;li&gt;Activity: Tracks and logs interactions, providing visibility into user engagement with the agent.&lt;/li&gt;
-&lt;li&gt;Analytics: Provides insights and performance metrics on agent usage, effectiveness, and user interactions.&lt;/li&gt;
-&lt;li&gt;Channels: Configures deployment options, which allows the agent to be accessible on various platforms like Microsoft Teams or internal and external websites.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;system-topic&quot;&gt;System Topic&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;System topics support essential behaviors, such as a custom request to speak to a person or end the conversation.&lt;/li&gt;
-&lt;li&gt;You can&#39;t create or delete system topics, but you can turn them off.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;custom-topic&quot;&gt;Custom Topic&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;The predefined custom topics cover common behaviors, such as greeting a customer, ending a conversation, or restarting conversation.&lt;/li&gt;
-&lt;li&gt;You can make changes to the predefined custom topics or remove them from your agent entirely.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;trigger-phrases&quot;&gt;Trigger Phrases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Trigger phrases indicate to the agent what typical user utterances should trigger a specific topic.&lt;/li&gt;
-&lt;li&gt;&lt;/li&gt;
-&lt;/ul&gt;
 </content>
   </entry>
 </feed>
