@@ -5,7 +5,7 @@
   <subtitle>This is a longer description about your blog.</subtitle>
   <link href="https://example.com/feed/feed.xml" rel="self" />
   <link href="https://example.com/" />
-  <updated>2026-12-16T17:01:38Z</updated>
+  <updated>2026-12-16T17:07:36Z</updated>
   <id>https://example.com/</id>
   <author>
     <name>Your Name</name>
@@ -13,7 +13,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/ms-learnings/part-1/" />
-    <updated>2026-12-16T17:01:38Z</updated>
+    <updated>2026-12-16T17:07:36Z</updated>
     <id>https://example.com/blog/ms-learnings/part-1/</id>
     <content type="html">&lt;h1 id=&quot;explore-microsoft-copilot-studio-and-agent-harnesses&quot;&gt;Explore Microsoft Copilot Studio and agent harnesses&lt;/h1&gt;
 &lt;h2 id=&quot;learning-path-1-get-started-with-ai-first-solutions&quot;&gt;Learning Path-1: Get started with Ai-first solutions&lt;/h2&gt;
@@ -66,7 +66,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/foundry-basics/" />
-    <updated>2026-12-16T17:01:38Z</updated>
+    <updated>2026-12-16T17:07:36Z</updated>
     <id>https://example.com/blog/microsoft-foundry/foundry-basics/</id>
     <content type="html">&lt;h1 id=&quot;microsoft-foundry-basics&quot;&gt;Microsoft Foundry Basics:&lt;/h1&gt;
 &lt;h2 id=&quot;foundry-rbac-roles&quot;&gt;Foundry RBAC roles:&lt;/h2&gt;
@@ -94,7 +94,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/azure-foundry-basics/" />
-    <updated>2026-12-16T17:01:38Z</updated>
+    <updated>2026-12-16T17:07:36Z</updated>
     <id>https://example.com/blog/microsoft-foundry/azure-foundry-basics/</id>
     <content type="html">&lt;h2 id=&quot;foundry-tools&quot;&gt;Foundry Tools&lt;/h2&gt;
 &lt;ol&gt;
@@ -104,12 +104,20 @@
 &lt;li&gt;Azure Document Intelligence - We can use pre-built or custom models to extract fields from complex documents such as invoices, receipts and forms.&lt;/li&gt;
 &lt;li&gt;Azure Content Understanding - It provides multi-modal content analysis capabilities to build models to extract data from forms and documents, images, videos, audio streams.&lt;/li&gt;
 &lt;/ol&gt;
+&lt;p&gt;Azure Tools were previously called as Azure AI Services or Azure Cognitive Services.&lt;/p&gt;
+&lt;h2 id=&quot;sdk&quot;&gt;SDK&lt;/h2&gt;
+&lt;p&gt;When building AI solutions on Azure, common SDK are:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Microsoft Foundry SDK&lt;/li&gt;
+&lt;li&gt;The OpenAI API&lt;/li&gt;
+&lt;li&gt;Foundry Tools SDKs&lt;/li&gt;
+&lt;/ol&gt;
 </content>
   </entry>
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/new-copilot-studio/" />
-    <updated>2026-12-16T17:01:38Z</updated>
+    <updated>2026-12-16T17:07:36Z</updated>
     <id>https://example.com/blog/copilot-studio/new-copilot-studio/</id>
     <content type="html">&lt;h1 id=&quot;the-new-copilot-studio-experience&quot;&gt;The New Copilot Studio Experience&lt;/h1&gt;
 &lt;hr&gt;
@@ -157,7 +165,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/everything/" />
-    <updated>2026-12-16T17:01:38Z</updated>
+    <updated>2026-12-16T17:07:36Z</updated>
     <id>https://example.com/blog/copilot-studio/everything/</id>
     <content type="html">&lt;h3 id=&quot;everything-start-to-finish&quot;&gt;Everything Start to Finish&lt;/h3&gt;
 &lt;h2 id=&quot;create-an-agent&quot;&gt;Create an agent&lt;/h2&gt;
@@ -238,7 +246,7 @@ g.&lt;/li&gt;
   <entry>
     <title></title>
     <link href="https://example.com/blog/ai-fundamentals/" />
-    <updated>2026-12-16T17:01:38Z</updated>
+    <updated>2026-12-16T17:07:36Z</updated>
     <id>https://example.com/blog/ai-fundamentals/</id>
     <content type="html">&lt;h1 id=&quot;ai-fundamentals&quot;&gt;AI Fundamentals&lt;/h1&gt;
 &lt;ul&gt;
