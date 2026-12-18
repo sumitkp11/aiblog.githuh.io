@@ -5,61 +5,15 @@
   <subtitle>This is a longer description about your blog.</subtitle>
   <link href="https://example.com/feed/feed.xml" rel="self" />
   <link href="https://example.com/" />
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T15:38:40Z</updated>
   <id>https://example.com/</id>
   <author>
     <name>Your Name</name>
   </author>
   <entry>
-    <title>Microsoft Dataverse Foundation</title>
-    <link href="https://example.com/blog/microsoft-dataverse/dataverse-basics/" />
-    <updated>2026-12-17T00:00:00Z</updated>
-    <id>https://example.com/blog/microsoft-dataverse/dataverse-basics/</id>
-    <content type="html">&lt;h2 id=&quot;microsoft-dataverse&quot;&gt;Microsoft Dataverse&lt;/h2&gt;
-&lt;h2 id=&quot;create-tables-using-copilot&quot;&gt;Create tables using Copilot&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Use &lt;code&gt;Start with Copilot&lt;/code&gt; and describe the table to be created.&lt;/li&gt;
-&lt;li&gt;Copilot interprets description and generates a draft table with suggested column names, data types and sample data to validate the structure.&lt;/li&gt;
-&lt;li&gt;Continue the conversation with Copilot to refine the table.&lt;/li&gt;
-&lt;li&gt;Each prompt will refine the table structure.&lt;/li&gt;
-&lt;li&gt;Copilot can also help define relationship between tables.&lt;/li&gt;
-&lt;li&gt;Copilot can help with integrating external data into existing tables by importing spreadsheet or connecting to external data sources.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;powerfx&quot;&gt;PowerFx&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;PowerFx is general-purpose, strongly-typed, declarative and functional programming language for low-code scenarios.
-a. General-purpose: Not limited to one narrow task. Used for wide range of app logic.
-b. Strongly-typed: Every value has a strict data type and PowerFx catches mismatched typed immediately.
-c. Declarative: Define what the result should be and PowerFx automatically recalculates and updates the app whenever the underlying data changes.
-d. Functional: Passing data into functions to get new results.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;It is similar to Microsoft Excel formulas.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;In Dataverse, PowerFx is used in:
-a. Formula columns
-b. Rollup columns: The data are recalculated on a scheduled basis and are useful for generating summary metrics without custom reports or queries.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;formula-columns&quot;&gt;Formula Columns&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;They automatically compute their value based on a PowerFx formula that references other columns in the same row or in related rows.&lt;/li&gt;
-&lt;li&gt;The values are computed on the server when the record is read.&lt;/li&gt;
-&lt;li&gt;They always reflect the current state of the underlying data.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;dataverse-functions&quot;&gt;Dataverse Functions&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;It allows to define named reusable functions in PowerFx logic that execute on the server.&lt;/li&gt;
-&lt;li&gt;Dataverse Function accept input parameters and can be called from apps and flows; calculated columns compute a single value when a record is read.&lt;/li&gt;
-&lt;/ol&gt;
-</content>
-  </entry>
-  <entry>
     <title></title>
     <link href="https://example.com/blog/ms-learnings/part-1/" />
-    <updated>2026-12-16T20:16:30Z</updated>
+    <updated>2026-12-18T15:38:40Z</updated>
     <id>https://example.com/blog/ms-learnings/part-1/</id>
     <content type="html">&lt;h1 id=&quot;explore-microsoft-copilot-studio-and-agent-harnesses&quot;&gt;Explore Microsoft Copilot Studio and agent harnesses&lt;/h1&gt;
 &lt;h2 id=&quot;learning-path-1-get-started-with-ai-first-solutions&quot;&gt;Learning Path-1: Get started with Ai-first solutions&lt;/h2&gt;
@@ -112,9 +66,30 @@ b. Rollup columns: The data are recalculated on a scheduled basis and are useful
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/foundry-basics/" />
-    <updated>2026-12-16T20:16:30Z</updated>
+    <updated>2026-12-18T15:38:40Z</updated>
     <id>https://example.com/blog/microsoft-foundry/foundry-basics/</id>
-    <content type="html">&lt;h1 id=&quot;microsoft-foundry-basics&quot;&gt;Microsoft Foundry Basics:&lt;/h1&gt;
+    <content type="html">&lt;h1 id=&quot;microsoft-foundry-basics&quot;&gt;Microsoft Foundry Basics&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Foundry provides tools to combine advanced AI capabilities with governance and integration.&lt;/li&gt;
+&lt;li&gt;Foundry enables to discover and evaluate models, manage safety and compliance, monitor performance and usage, support workflows where AI agents can take actions.&lt;/li&gt;
+&lt;li&gt;It runs on Azure global cloud, integrate with existing Azure services.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;approaches-to-take&quot;&gt;Approaches to take&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Prebuilt tools: Fastest time to value, built-in safety, predictable cost.&lt;/li&gt;
+&lt;li&gt;Foundry models: For generative tasks, supports creativity, but with higher cost and latency, requires safety and monitoring&lt;/li&gt;
+&lt;li&gt;RAG: Responses must be grounded, improves factual accuracy, reduces incorrect or fabricated information.&lt;/li&gt;
+&lt;li&gt;Fine-tuning or custom models: Domain-specific language, high precision for niche tasks, requires curated data.&lt;/li&gt;
+&lt;li&gt;Agentic orchestration: multi-step workflow, end-to-end orchestration, added complexity.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;cost-optimization-strategies&quot;&gt;Cost Optimization Strategies&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Start small with PAYG model for PoCs then scale gradually.&lt;/li&gt;
+&lt;li&gt;Right-size your models to deliver the same business value at a fraction of the cost. Later match model size on complexity of the task.&lt;/li&gt;
+&lt;li&gt;Optimize repetitive tasks&lt;/li&gt;
+&lt;li&gt;Monitor and set alerts using Microsoft Cost Management and Azure Monitor. Keep budgets on track.&lt;/li&gt;
+&lt;li&gt;Get discounts and reserved capacity.&lt;/li&gt;
+&lt;/ol&gt;
 &lt;h2 id=&quot;foundry-rbac-roles&quot;&gt;Foundry RBAC roles:&lt;/h2&gt;
 &lt;ol&gt;
 &lt;li&gt;Foundry User&lt;/li&gt;
@@ -140,7 +115,7 @@ b. Rollup columns: The data are recalculated on a scheduled basis and are useful
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/azure-foundry-basics/" />
-    <updated>2026-12-16T20:16:30Z</updated>
+    <updated>2026-12-18T15:38:40Z</updated>
     <id>https://example.com/blog/microsoft-foundry/azure-foundry-basics/</id>
     <content type="html">&lt;h2 id=&quot;foundry-tools&quot;&gt;Foundry Tools&lt;/h2&gt;
 &lt;ol&gt;
@@ -163,7 +138,7 @@ b. Rollup columns: The data are recalculated on a scheduled basis and are useful
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/new-copilot-studio/" />
-    <updated>2026-12-16T20:16:30Z</updated>
+    <updated>2026-12-18T15:38:40Z</updated>
     <id>https://example.com/blog/copilot-studio/new-copilot-studio/</id>
     <content type="html">&lt;h1 id=&quot;the-new-copilot-studio-experience&quot;&gt;The New Copilot Studio Experience&lt;/h1&gt;
 &lt;hr&gt;
@@ -211,7 +186,7 @@ b. Rollup columns: The data are recalculated on a scheduled basis and are useful
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/everything/" />
-    <updated>2026-12-16T20:16:30Z</updated>
+    <updated>2026-12-18T15:38:40Z</updated>
     <id>https://example.com/blog/copilot-studio/everything/</id>
     <content type="html">&lt;h3 id=&quot;everything-start-to-finish&quot;&gt;Everything Start to Finish&lt;/h3&gt;
 &lt;h2 id=&quot;create-an-agent&quot;&gt;Create an agent&lt;/h2&gt;
@@ -292,7 +267,7 @@ g.&lt;/li&gt;
   <entry>
     <title></title>
     <link href="https://example.com/blog/ai-fundamentals/" />
-    <updated>2026-12-16T20:16:30Z</updated>
+    <updated>2026-12-18T15:38:40Z</updated>
     <id>https://example.com/blog/ai-fundamentals/</id>
     <content type="html">&lt;h1 id=&quot;ai-fundamentals&quot;&gt;AI Fundamentals&lt;/h1&gt;
 &lt;ul&gt;
@@ -381,6 +356,52 @@ Agents | Evaluations | Files and datasets | Vector indexes | Flows | Connections
 &lt;/li&gt;
 &lt;li&gt;&lt;/li&gt;
 &lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Microsoft Dataverse Foundation</title>
+    <link href="https://example.com/blog/microsoft-dataverse/dataverse-basics/" />
+    <updated>2026-12-17T00:00:00Z</updated>
+    <id>https://example.com/blog/microsoft-dataverse/dataverse-basics/</id>
+    <content type="html">&lt;h2 id=&quot;microsoft-dataverse&quot;&gt;Microsoft Dataverse&lt;/h2&gt;
+&lt;h2 id=&quot;create-tables-using-copilot&quot;&gt;Create tables using Copilot&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Use &lt;code&gt;Start with Copilot&lt;/code&gt; and describe the table to be created.&lt;/li&gt;
+&lt;li&gt;Copilot interprets description and generates a draft table with suggested column names, data types and sample data to validate the structure.&lt;/li&gt;
+&lt;li&gt;Continue the conversation with Copilot to refine the table.&lt;/li&gt;
+&lt;li&gt;Each prompt will refine the table structure.&lt;/li&gt;
+&lt;li&gt;Copilot can also help define relationship between tables.&lt;/li&gt;
+&lt;li&gt;Copilot can help with integrating external data into existing tables by importing spreadsheet or connecting to external data sources.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;powerfx&quot;&gt;PowerFx&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;PowerFx is general-purpose, strongly-typed, declarative and functional programming language for low-code scenarios.
+a. General-purpose: Not limited to one narrow task. Used for wide range of app logic.
+b. Strongly-typed: Every value has a strict data type and PowerFx catches mismatched typed immediately.
+c. Declarative: Define what the result should be and PowerFx automatically recalculates and updates the app whenever the underlying data changes.
+d. Functional: Passing data into functions to get new results.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;It is similar to Microsoft Excel formulas.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In Dataverse, PowerFx is used in:
+a. Formula columns
+b. Rollup columns: The data are recalculated on a scheduled basis and are useful for generating summary metrics without custom reports or queries.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;formula-columns&quot;&gt;Formula Columns&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;They automatically compute their value based on a PowerFx formula that references other columns in the same row or in related rows.&lt;/li&gt;
+&lt;li&gt;The values are computed on the server when the record is read.&lt;/li&gt;
+&lt;li&gt;They always reflect the current state of the underlying data.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;dataverse-functions&quot;&gt;Dataverse Functions&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;It allows to define named reusable functions in PowerFx logic that execute on the server.&lt;/li&gt;
+&lt;li&gt;Dataverse Function accept input parameters and can be called from apps and flows; calculated columns compute a single value when a record is read.&lt;/li&gt;
+&lt;/ol&gt;
 </content>
   </entry>
   <entry>
