@@ -37,7 +37,9 @@ tags: ["certification"]
 1. Set goal: get high-level objectives from the user.
 2. Monitor trigger: deadlines | data changes | external events
 3. Self-planning: break down the objective into sub-tasks, create a plan
-4. Iterative action:
+4. Iterative action: loop through plans and actions multiple times to execute to achieve objective.
+5. Report/Communicate: Summarize outcomes or requests input only when necessary.
+6. Continuous learning: agent update memory and strategies based on outcomes to improve future.
 
 
 
