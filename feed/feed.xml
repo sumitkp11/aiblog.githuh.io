@@ -5,7 +5,7 @@
   <subtitle>This is a longer description about your blog.</subtitle>
   <link href="https://example.com/feed/feed.xml" rel="self" />
   <link href="https://example.com/" />
-  <updated>2026-12-18T15:38:40Z</updated>
+  <updated>2026-12-18T17:55:53Z</updated>
   <id>https://example.com/</id>
   <author>
     <name>Your Name</name>
@@ -13,7 +13,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/ms-learnings/part-1/" />
-    <updated>2026-12-18T15:38:40Z</updated>
+    <updated>2026-12-18T17:55:53Z</updated>
     <id>https://example.com/blog/ms-learnings/part-1/</id>
     <content type="html">&lt;h1 id=&quot;explore-microsoft-copilot-studio-and-agent-harnesses&quot;&gt;Explore Microsoft Copilot Studio and agent harnesses&lt;/h1&gt;
 &lt;h2 id=&quot;learning-path-1-get-started-with-ai-first-solutions&quot;&gt;Learning Path-1: Get started with Ai-first solutions&lt;/h2&gt;
@@ -66,7 +66,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/foundry-basics/" />
-    <updated>2026-12-18T15:38:40Z</updated>
+    <updated>2026-12-18T17:55:53Z</updated>
     <id>https://example.com/blog/microsoft-foundry/foundry-basics/</id>
     <content type="html">&lt;h1 id=&quot;microsoft-foundry-basics&quot;&gt;Microsoft Foundry Basics&lt;/h1&gt;
 &lt;ul&gt;
@@ -115,7 +115,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/azure-foundry-basics/" />
-    <updated>2026-12-18T15:38:40Z</updated>
+    <updated>2026-12-18T17:55:53Z</updated>
     <id>https://example.com/blog/microsoft-foundry/azure-foundry-basics/</id>
     <content type="html">&lt;h2 id=&quot;foundry-tools&quot;&gt;Foundry Tools&lt;/h2&gt;
 &lt;ol&gt;
@@ -138,7 +138,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/new-copilot-studio/" />
-    <updated>2026-12-18T15:38:40Z</updated>
+    <updated>2026-12-18T17:55:53Z</updated>
     <id>https://example.com/blog/copilot-studio/new-copilot-studio/</id>
     <content type="html">&lt;h1 id=&quot;the-new-copilot-studio-experience&quot;&gt;The New Copilot Studio Experience&lt;/h1&gt;
 &lt;hr&gt;
@@ -186,7 +186,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/everything/" />
-    <updated>2026-12-18T15:38:40Z</updated>
+    <updated>2026-12-18T17:55:53Z</updated>
     <id>https://example.com/blog/copilot-studio/everything/</id>
     <content type="html">&lt;h3 id=&quot;everything-start-to-finish&quot;&gt;Everything Start to Finish&lt;/h3&gt;
 &lt;h2 id=&quot;create-an-agent&quot;&gt;Create an agent&lt;/h2&gt;
@@ -267,7 +267,7 @@ g.&lt;/li&gt;
   <entry>
     <title></title>
     <link href="https://example.com/blog/ai-fundamentals/" />
-    <updated>2026-12-18T15:38:40Z</updated>
+    <updated>2026-12-18T17:55:53Z</updated>
     <id>https://example.com/blog/ai-fundamentals/</id>
     <content type="html">&lt;h1 id=&quot;ai-fundamentals&quot;&gt;AI Fundamentals&lt;/h1&gt;
 &lt;ul&gt;
@@ -406,6 +406,53 @@ b. Rollup columns: The data are recalculated on a scheduled basis and are useful
   </entry>
   <entry>
     <title>Microsoft AI Certification 2027 Targets</title>
+    <link href="https://example.com/blog/building-ai-agents/" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <id>https://example.com/blog/building-ai-agents/</id>
+    <content type="html">&lt;h2 id=&quot;ai-agent&quot;&gt;AI Agent&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;AI agents are intelligent systems that use AI to automate and execute business processes.&lt;/li&gt;
+&lt;li&gt;Agents as Retrieval agents, Task agents and Autonomous agents.&lt;/li&gt;
+&lt;li&gt;AI agents deliver: Increased productivity | Cost saving | improved accuracy | enhanced compliance | better collaboration | stronger security | faster turnaround times | scalability&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;common-ai-agent-use-cases&quot;&gt;Common AI agent use cases&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Customer support to handle inquiries, troubleshoot issues&lt;/li&gt;
+&lt;li&gt;IT operations that monitor systems, resolve incidents, manage tickets&lt;/li&gt;
+&lt;li&gt;Automated finance reporting, fraud detection and compliance checks&lt;/li&gt;
+&lt;li&gt;HR to support onboarding, answering policy questions and managing employee requests&lt;/li&gt;
+&lt;li&gt;Sales and marketing to get leads, personalize outreach and optimize campaigns&lt;/li&gt;
+&lt;li&gt;Operations management for supply chains, scheduling and logistics.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;agent-architecture&quot;&gt;Agent architecture&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Foundation model or LLM&lt;/li&gt;
+&lt;li&gt;Orchestrator&lt;/li&gt;
+&lt;li&gt;Knowledge: includes instructions and grounding data. Knowledge can structured or unstructured data, documents, databases or real-time inputs.&lt;/li&gt;
+&lt;li&gt;Skills and tools&lt;/li&gt;
+&lt;li&gt;Autonomy to guide agent to interpret information and choose action with decision-making frameworks, rule-based logic, triggers for autonomous capabilities.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;working-of-an-agent&quot;&gt;Working of an Agent&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Input&lt;/li&gt;
+&lt;li&gt;Understanding: LLM interprets input | determines intent | extracts relevant information&lt;/li&gt;
+&lt;li&gt;Plan: The orchestrator decide steps to take&lt;/li&gt;
+&lt;li&gt;Action: Perform required actions using its skills or tools&lt;/li&gt;
+&lt;li&gt;Generate response: based on results of the action or current context.&lt;/li&gt;
+&lt;li&gt;Communicate: deliver response to the user&lt;/li&gt;
+&lt;li&gt;Learn: agent store relevant context or feedback to improve future interactions.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;working-of-an-autonomous-agent&quot;&gt;Working of an Autonomous agent&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Set goal: get high-level objectives from the user.&lt;/li&gt;
+&lt;li&gt;Monitor trigger: deadlines | data changes | external events&lt;/li&gt;
+&lt;li&gt;Self-planning: break down the objective into sub-tasks, create a plan&lt;/li&gt;
+&lt;li&gt;Iterative action:&lt;/li&gt;
+&lt;/ol&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Microsoft AI Certification 2027 Targets</title>
     <link href="https://example.com/blog/ai-certification/" />
     <updated>2026-12-16T00:00:00Z</updated>
     <id>https://example.com/blog/ai-certification/</id>
@@ -496,77 +543,6 @@ b. Rollup columns: The data are recalculated on a scheduled basis and are useful
 &lt;li&gt;Input.Time&lt;/li&gt;
 &lt;li&gt;Input.Toggle&lt;/li&gt;
 &lt;/ol&gt;
-</content>
-  </entry>
-  <entry>
-    <title>Interview Topics</title>
-    <link href="https://example.com/blog/copilot-studio/interview-topics/" />
-    <updated>2026-10-26T00:00:00Z</updated>
-    <id>https://example.com/blog/copilot-studio/interview-topics/</id>
-    <content type="html">&lt;h2 id=&quot;interview-terms&quot;&gt;Interview Terms&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Topic: System topic, User topic&lt;/li&gt;
-&lt;li&gt;Trigger Phrases&lt;/li&gt;
-&lt;li&gt;Generative Answers&lt;/li&gt;
-&lt;li&gt;Data sources&lt;/li&gt;
-&lt;li&gt;Node: Question node, message node, condition node&lt;/li&gt;
-&lt;li&gt;Variable: global scope, topic scope&lt;/li&gt;
-&lt;li&gt;Entity: prebuilt entities, custom entities&lt;/li&gt;
-&lt;li&gt;Plugin&lt;/li&gt;
-&lt;li&gt;Power Platform Connectors&lt;/li&gt;
-&lt;li&gt;Power Automate Cloud Flows&lt;/li&gt;
-&lt;li&gt;Bot Framework Skills&lt;/li&gt;
-&lt;li&gt;Authentication&lt;/li&gt;
-&lt;li&gt;Content moderation&lt;/li&gt;
-&lt;li&gt;Copilot Studio Analytics&lt;/li&gt;
-&lt;li&gt;Session&lt;/li&gt;
-&lt;li&gt;Fallback rate&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;modern-agent-and-orchestration-concepts&quot;&gt;Modern Agent &amp;amp; Orchestration Concepts&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Agent: autonomous &amp;amp; semi-autonomous agent&lt;/li&gt;
-&lt;li&gt;Generative Orchestration&lt;/li&gt;
-&lt;li&gt;Authoring: Classic &amp;amp; Modern&lt;/li&gt;
-&lt;li&gt;System Instructions&lt;/li&gt;
-&lt;li&gt;Agent Persona&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;conversation-design-and-flow-logic&quot;&gt;Conversation Design &amp;amp; Flow Logic&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Topic: System topics &amp;amp; User topics&lt;/li&gt;
-&lt;li&gt;Trigger phrases&lt;/li&gt;
-&lt;li&gt;Nodes: Message node, Question node, Condition, Condition Groups, Call an Action Node&lt;/li&gt;
-&lt;li&gt;Variables: Topic scoped &amp;amp; Global variables&lt;/li&gt;
-&lt;li&gt;Entities: Prebuilt &amp;amp; Custom entities&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;knowledge-grounding&quot;&gt;Knowledge Grounding&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Generative answers&lt;/li&gt;
-&lt;li&gt;Data Sources&lt;/li&gt;
-&lt;li&gt;Content moderation&lt;/li&gt;
-&lt;li&gt;Model selection&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;tools&quot;&gt;Tools&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Plugins / Custom Actions&lt;/li&gt;
-&lt;li&gt;Workflows&lt;/li&gt;
-&lt;li&gt;Connectors&lt;/li&gt;
-&lt;li&gt;API&lt;/li&gt;
-&lt;li&gt;Agent-as-a-skill&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;deployment&quot;&gt;Deployment&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Channels&lt;/li&gt;
-&lt;li&gt;Direct Line Protocol&lt;/li&gt;
-&lt;li&gt;App Integration&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;governance&quot;&gt;Governance&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Environment Strategy&lt;/li&gt;
-&lt;li&gt;Data Loss Prevention&lt;/li&gt;
-&lt;li&gt;Authentication&lt;/li&gt;
-&lt;li&gt;Activity Maps&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&quot;analytics&quot;&gt;Analytics&lt;/h2&gt;
 </content>
   </entry>
 </feed>
