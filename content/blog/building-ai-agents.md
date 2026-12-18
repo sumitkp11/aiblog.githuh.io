@@ -41,6 +41,20 @@ tags: ["certification"]
 5. Report/Communicate: Summarize outcomes or requests input only when necessary.
 6. Continuous learning: agent update memory and strategies based on outcomes to improve future.
 
+## The Copilot Ecosystem
+1. Microsoft 365 Copilot API: It includes Copilot Retrieval API, Copilot Chat API, Copilot Search API.
+2. Work IQ API: Supports A2A, MCP and REST protocols.
+
+## Supported Channels
+1. Microsoft Copilot
+2. Microsoft Teams
+3. SharePoint
+4. Voice
+5. Custom apps and websites
+6. Messaging channels
+7. Agent-to-Agent (A2A)
+
+
 
 
 
