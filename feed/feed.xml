@@ -5,7 +5,7 @@
   <subtitle>This is a longer description about your blog.</subtitle>
   <link href="https://example.com/feed/feed.xml" rel="self" />
   <link href="https://example.com/" />
-  <updated>2026-12-18T17:55:53Z</updated>
+  <updated>2026-12-18T18:17:32Z</updated>
   <id>https://example.com/</id>
   <author>
     <name>Your Name</name>
@@ -13,7 +13,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/ms-learnings/part-1/" />
-    <updated>2026-12-18T17:55:53Z</updated>
+    <updated>2026-12-18T18:17:32Z</updated>
     <id>https://example.com/blog/ms-learnings/part-1/</id>
     <content type="html">&lt;h1 id=&quot;explore-microsoft-copilot-studio-and-agent-harnesses&quot;&gt;Explore Microsoft Copilot Studio and agent harnesses&lt;/h1&gt;
 &lt;h2 id=&quot;learning-path-1-get-started-with-ai-first-solutions&quot;&gt;Learning Path-1: Get started with Ai-first solutions&lt;/h2&gt;
@@ -66,7 +66,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/foundry-basics/" />
-    <updated>2026-12-18T17:55:53Z</updated>
+    <updated>2026-12-18T18:17:32Z</updated>
     <id>https://example.com/blog/microsoft-foundry/foundry-basics/</id>
     <content type="html">&lt;h1 id=&quot;microsoft-foundry-basics&quot;&gt;Microsoft Foundry Basics&lt;/h1&gt;
 &lt;ul&gt;
@@ -115,7 +115,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/microsoft-foundry/azure-foundry-basics/" />
-    <updated>2026-12-18T17:55:53Z</updated>
+    <updated>2026-12-18T18:17:32Z</updated>
     <id>https://example.com/blog/microsoft-foundry/azure-foundry-basics/</id>
     <content type="html">&lt;h2 id=&quot;foundry-tools&quot;&gt;Foundry Tools&lt;/h2&gt;
 &lt;ol&gt;
@@ -138,7 +138,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/new-copilot-studio/" />
-    <updated>2026-12-18T17:55:53Z</updated>
+    <updated>2026-12-18T18:17:32Z</updated>
     <id>https://example.com/blog/copilot-studio/new-copilot-studio/</id>
     <content type="html">&lt;h1 id=&quot;the-new-copilot-studio-experience&quot;&gt;The New Copilot Studio Experience&lt;/h1&gt;
 &lt;hr&gt;
@@ -186,7 +186,7 @@
   <entry>
     <title></title>
     <link href="https://example.com/blog/copilot-studio/everything/" />
-    <updated>2026-12-18T17:55:53Z</updated>
+    <updated>2026-12-18T18:17:32Z</updated>
     <id>https://example.com/blog/copilot-studio/everything/</id>
     <content type="html">&lt;h3 id=&quot;everything-start-to-finish&quot;&gt;Everything Start to Finish&lt;/h3&gt;
 &lt;h2 id=&quot;create-an-agent&quot;&gt;Create an agent&lt;/h2&gt;
@@ -267,7 +267,7 @@ g.&lt;/li&gt;
   <entry>
     <title></title>
     <link href="https://example.com/blog/ai-fundamentals/" />
-    <updated>2026-12-18T17:55:53Z</updated>
+    <updated>2026-12-18T18:17:32Z</updated>
     <id>https://example.com/blog/ai-fundamentals/</id>
     <content type="html">&lt;h1 id=&quot;ai-fundamentals&quot;&gt;AI Fundamentals&lt;/h1&gt;
 &lt;ul&gt;
@@ -447,7 +447,9 @@ b. Rollup columns: The data are recalculated on a scheduled basis and are useful
 &lt;li&gt;Set goal: get high-level objectives from the user.&lt;/li&gt;
 &lt;li&gt;Monitor trigger: deadlines | data changes | external events&lt;/li&gt;
 &lt;li&gt;Self-planning: break down the objective into sub-tasks, create a plan&lt;/li&gt;
-&lt;li&gt;Iterative action:&lt;/li&gt;
+&lt;li&gt;Iterative action: loop through plans and actions multiple times to execute to achieve objective.&lt;/li&gt;
+&lt;li&gt;Report/Communicate: Summarize outcomes or requests input only when necessary.&lt;/li&gt;
+&lt;li&gt;Continuous learning: agent update memory and strategies based on outcomes to improve future.&lt;/li&gt;
 &lt;/ol&gt;
 </content>
   </entry>
